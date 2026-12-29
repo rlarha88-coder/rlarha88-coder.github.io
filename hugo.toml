@@ -1,0 +1,4 @@
+baseURL = 'https://rlarha88-coder.github.io/'
+locale = 'ko'
+title = 'My New Hugo Project'
+theme = "ananke"
