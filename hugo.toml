@@ -2,3 +2,11 @@ baseURL = 'https://rlarha88-coder.github.io/'
 locale = 'ko'
 title = 'My New Hugo Project'
 theme = "ananke"
+
+[params]
+  body_classes = "avenir"
+
+[params.ananke]
+  custom_css = ["custom.css"]
+  [params.ananke.cover]
+    style = "background-color: #81b6e8;"
